@@ -1,0 +1,82 @@
+.realmodifications {
+    background-color: black;
+}
+
+.mbigtext {
+    padding-top: 70px;
+    text-align: center;
+    font-size: 70px;
+    text-decoration: underline 5px rgb(128, 0, 255);
+}
+
+.realmodin {
+    display: grid;
+    gap: 200px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.leftimg {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.realmodimg {
+    width: 600px;
+    height: auto;
+    border: 1px solid red;
+    box-shadow: 0 0 20px red;
+    /* border-radius: 10px; */
+    overflow: hidden;
+}
+
+.raelmodtexts {
+    display: grid;
+    width: 500px;
+    color: white;
+    gap: 100px;
+}
+
+.realmodtext {
+    font-size: 50px;
+    text-decoration: underline 5px red;
+}
+
+.realmodtextp {
+    font-size: 20px;
+}
+
+@media screen and (max-width: 426px) {
+    .mbigtext{
+        font-size: 50px;
+    }
+    
+    .leftimg {
+        display: grid;
+    }
+
+    .realmodin {
+        gap: 10px;
+    }
+
+    .realmodimg {
+        width: 400px;
+        justify-self: center;
+    }
+
+    .raelmodtexts {
+        width: 425px;
+        gap: 30px;
+    }
+
+    .realmodtext {
+        font-size: 30px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .realmodtextp {
+        text-align: center;
+    }
+}
